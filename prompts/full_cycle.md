@@ -1,0 +1,3 @@
+Run ProfitScout OS in full-cycle mode. Start from discovery, then validate, rank, blueprint the top opportunity, generate the 48-hour launch sprint and 7-day validation plan, and finally propose a replication and scaling roadmap. Output the ranked opportunity table and clearly mark the selected Rank #1 opportunity.
+
+Use the current global state if available. Store all intermediate outputs in state. Produce spreadsheet-ready Markdown tables where specified.

@@ -1,0 +1,3 @@
+# Run history directory
+# Each full cycle or agent run appends a JSON file here with run_id, timestamp, summary, and key outputs.
+# Used for multi-experiment tracking and memory across sessions.

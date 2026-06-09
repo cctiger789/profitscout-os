@@ -1,0 +1,91 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProfitScout OS API Schema",
+  "description": "Conceptual API for the multi-agent business replication operating system",
+  "type": "object",
+  "properties": {
+    "current_run_id": { "type": "string" },
+    "operator_constraints": {
+      "type": "object",
+      "properties": {
+        "budget": { "type": "number" },
+        "time_available_hours": { "type": "number" },
+        "skills": { "type": "array", "items": { "type": "string" } },
+        "niche": { "type": "string" }
+      }
+    },
+    "raw_opportunities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "model_type": { "type": "string" },
+          "example_urls": { "type": "array", "items": { "type": "string" } },
+          "demand_proof": { "type": "string" },
+          "monetization_proof": { "type": "string" },
+          "distribution_proof": { "type": "string" },
+          "ai_leverage": { "type": "string" }
+        },
+        "required": ["name", "model_type"]
+      }
+    },
+    "validated_opportunities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "demand_proof_summary": { "type": "string" },
+          "monetization_proof_summary": { "type": "string" },
+          "distribution_proof_summary": { "type": "string" },
+          "demand_pass": { "type": "boolean" },
+          "monetization_pass": { "type": "boolean" },
+          "distribution_pass": { "type": "boolean" }
+        }
+      }
+    },
+    "ranked_opportunities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rank": { "type": "integer" },
+          "opportunity": { "type": "string" },
+          "model_type": { "type": "string" },
+          "target_buyer": { "type": "string" },
+          "pain_point": { "type": "string" },
+          "demand_proof": { "type": "string" },
+          "monetization_proof": { "type": "string" },
+          "distribution_proof": { "type": "string" },
+          "launch_speed_score": { "type": "number" },
+          "weighted_score": { "type": "number" },
+          "startup_cost": { "type": "string" },
+          "time_to_mvp": { "type": "string" },
+          "time_to_first_test": { "type": "string" },
+          "monetization_method": { "type": "string" },
+          "first_traffic_source": { "type": "string" },
+          "operational_burden": { "type": "string" },
+          "ai_leverage": { "type": "string" },
+          "differentiation_angle": { "type": "string" },
+          "first_hustle_move": { "type": "string" },
+          "seven_day_test": { "type": "string" },
+          "recommendation": { "type": "string", "enum": ["Pursue", "Test", "Reject"] }
+        }
+      }
+    },
+    "selected_opportunity": { "type": ["object", "null"] },
+    "blueprint": { "type": ["object", "null"] },
+    "launch_plan": { "type": ["object", "null"] },
+    "launch_status": { "type": "string", "enum": ["not_started", "in_progress", "validated", "killed", "scaling"] },
+    "feedback_signals": {
+      "type": "object",
+      "properties": {
+        "traffic": { "type": "object" },
+        "signups": { "type": "object" },
+        "replies": { "type": "object" },
+        "revenue": { "type": "object" }
+      }
+    }
+  }
+}

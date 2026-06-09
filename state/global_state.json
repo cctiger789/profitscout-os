@@ -1,0 +1,23 @@
+{
+  "current_run_id": null,
+  "operator_constraints": {
+    "budget": null,
+    "time_available": null,
+    "skills": [],
+    "niche": null
+  },
+  "raw_opportunities": [],
+  "validated_opportunities": [],
+  "ranked_opportunities": [],
+  "selected_opportunity": null,
+  "blueprint": null,
+  "launch_plan": null,
+  "launch_status": "not_started",
+  "feedback_signals": {
+    "traffic": {},
+    "signups": {},
+    "replies": {},
+    "revenue": {}
+  },
+  "last_updated": null
+}
